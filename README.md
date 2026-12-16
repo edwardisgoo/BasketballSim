@@ -1,3 +1,9 @@
+# BasketballSim: Front Office
+
+**New:** [Play the browser-based franchise edition](franchise/README.md). Clone this branch and open `franchise/index.html` in a browser. The original Windows prototype is preserved below.
+
+---
+
 # BasketballSim
 
 A work-in-progress basketball franchise simulation game built with C# and WPF. Run a draft, simulate a full 82-game season, and see your team through the playoffs.
