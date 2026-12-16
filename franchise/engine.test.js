@@ -2,6 +2,7 @@ const assert=require("node:assert/strict");const E=require("./engine.js");
 for(const seed of [42,2027,999]){
  let s=E.newLeague(seed);assert.deepEqual(s,E.newLeague(seed));assert.equal(s.teams.length,30);assert.equal(new Set(s.teams.flatMap(t=>t.roster.map(p=>p.id))).size,450);
  for(let year=0;year<3;year++){
+  assert(s.teams.every(t=>E.payroll(t)<=160.00001));
   let homes=Array(30).fill(0),aways=Array(30).fill(0);
   for(let day of s.schedule){assert.equal(new Set(day.flat()).size,30);for(let [a,b] of day){homes[a]++;aways[b]++}}
   assert(homes.every(n=>n===41)&&aways.every(n=>n===41));
